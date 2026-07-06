@@ -7,11 +7,11 @@ export default function SectionExperience() {
         <SectionHeading line1="2 YEARS OF" line2="EXPERIENCE" />
         <div className="flex flex-col">
 
-          <div className="reveal rd1 grid grid-cols-[190px_1fr] items-start gap-7 py-7">
+          <div className="reveal rd1 grid grid-cols-[290px_1fr] items-start gap-4 py-7">
             <div>
               <p className="mb-1 text-[13px] font-bold text-(--text)">Trung Son Alpha</p>
               <p className="font-mono-code mb-1.5 text-[11px] tabular-nums text-(--muted)">2024 – Present</p>
-              <div className="inline-flex items-center gap-1.25 rounded-(--r) bg-(--primary)/10 px-1.75 py-0.75 text-[10px] font-bold uppercase tracking-[0.08em] text-(--primary)">
+              <div className="inline-flex items-center gap-1.25 rounded-(--r) bg-(--primary)/10 p-2 text-[10px] font-bold uppercase tracking-[0.08em] text-(--primary)">
                 <svg width="10" height="10" viewBox="0 0 10 10" fill="none">
                   <path d="M5 1l1.12 2.27 2.5.36-1.81 1.76.43 2.49L5 6.77 2.76 7.88l.43-2.49L1.38 3.63l2.5-.36L5 1z" fill="currentColor" />
                 </svg>
@@ -31,7 +31,7 @@ export default function SectionExperience() {
 
           <div className="h-px bg-white/4" />
 
-          <div className="reveal rd2 grid grid-cols-[190px_1fr] items-start gap-7 py-7">
+          <div className="reveal rd2 grid grid-cols-[290px_1fr] items-start gap-4 py-7">
             <div>
               <p className="mb-1 text-[13px] font-bold text-(--text)">FPT Polytechnic<br />Can Tho</p>
               <p className="font-mono-code text-[11px] tabular-nums text-(--muted)">2021 – 2024</p>
