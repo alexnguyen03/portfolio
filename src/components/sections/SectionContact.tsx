@@ -2,7 +2,7 @@ import SectionHeading from "@/components/SectionHeading";
 
 export default function SectionContact() {
   return (
-    <section id="contact" className="relative overflow-hidden pt-16 px-18 pb-20">
+    <section id="contact" className="relative overflow-hidden px-5 pt-10 pb-16 md:px-18 md:pt-16 md:pb-20">
       <div className="relative z-10">
         <SectionHeading line1="LET'S BUILD" line2="TOGETHER." />
         <p className="reveal rd1 mb-8 max-w-[48ch] text-[15px] leading-[1.75] text-(--muted)">

@@ -14,8 +14,8 @@ export default function Home() {
       <NoiseLayer />
       <ScrollReveal />
 
-      <div className="relative z-10 mx-auto grid max-w-7xl grid-cols-[var(--sidebar)_1fr] items-start">
-        <aside className="sticky top-0 flex h-screen flex-col justify-center self-start p-5 pb-4">
+      <div className="relative z-10 mx-auto max-w-7xl md:grid md:grid-cols-[var(--sidebar)_1fr] md:items-start">
+        <aside className="p-5 pb-4 md:sticky md:top-0 md:flex md:h-screen md:flex-col md:justify-center md:self-start">
           <ProfileCard />
           <SettingsGroup />
         </aside>

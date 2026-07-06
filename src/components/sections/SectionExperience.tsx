@@ -2,12 +2,12 @@ import SectionHeading from "@/components/SectionHeading";
 
 export default function SectionExperience() {
   return (
-    <section id="experience" className="relative overflow-hidden pt-16 px-18 pb-20">
+    <section id="experience" className="relative overflow-hidden px-5 pt-10 pb-16 md:px-18 md:pt-16 md:pb-20">
       <div className="relative z-10">
         <SectionHeading line1="2 YEARS OF" line2="EXPERIENCE" />
         <div className="flex flex-col">
 
-          <div className="reveal rd1 grid grid-cols-[290px_1fr] items-start gap-4 py-7">
+          <div className="reveal rd1 grid grid-cols-1 md:grid-cols-[290px_1fr] items-start gap-4 py-7">
             <div>
               <p className="mb-1 text-[13px] font-bold text-(--text)">Trung Son Alpha</p>
               <p className="font-mono-code mb-1.5 text-[11px] tabular-nums text-(--muted)">2024 – Present</p>
@@ -31,7 +31,7 @@ export default function SectionExperience() {
 
           <div className="h-px bg-white/4" />
 
-          <div className="reveal rd2 grid grid-cols-[290px_1fr] items-start gap-4 py-7">
+          <div className="reveal rd2 grid grid-cols-1 md:grid-cols-[290px_1fr] items-start gap-4 py-7">
             <div>
               <p className="mb-1 text-[13px] font-bold text-(--text)">FPT Polytechnic<br />Can Tho</p>
               <p className="font-mono-code text-[11px] tabular-nums text-(--muted)">2021 – 2024</p>

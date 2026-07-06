@@ -6,7 +6,7 @@ export default function ProfileCard() {
   return (
     <div className="relative w-full overflow-hidden rounded-(--r) shadow-lg">
       {/* Avatar */}
-      <div className="relative aspect-3/4 w-full overflow-hidden">
+      <div className="relative aspect-4/5 w-full overflow-hidden md:aspect-3/4">
         <Image
           src="/avt.jpg"
           alt="Hoai Nam"

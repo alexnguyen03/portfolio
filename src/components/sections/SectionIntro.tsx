@@ -3,7 +3,7 @@ import SectionHeading from "@/components/SectionHeading";
 
 export default function SectionIntro() {
   return (
-    <section id="intro" className="relative overflow-hidden pt-16 px-[72px] pb-20">
+    <section id="intro" className="relative overflow-hidden px-5 pt-10 pb-16 md:px-[72px] md:pt-16 md:pb-20">
       <ConstellationCanvas />
 
       {/* Decorative rings */}

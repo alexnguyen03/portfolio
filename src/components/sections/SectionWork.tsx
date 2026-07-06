@@ -55,7 +55,7 @@ const projects = [
 
 export default function SectionWork() {
   return (
-    <section id="work" className="relative overflow-hidden pt-16 px-18 pb-20">
+    <section id="work" className="relative overflow-hidden px-5 pt-10 pb-16 md:px-18 md:pt-16 md:pb-20">
       <div className="relative z-10">
         <SectionHeading line1="SELECTED" line2="WORK" />
         <div className="flex flex-col gap-2">
