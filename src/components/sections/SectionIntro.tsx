@@ -39,7 +39,7 @@ export default function SectionIntro() {
             { n: "5", l: "Enterprise\nProjects" },
             { n: "1", l: "Outstanding\nAward" },
           ].map(({ n, l }) => (
-            <div key={n} className="flex flex-1 flex-col gap-2 rounded-(--r) bg-(--card) px-5 py-4">
+            <div key={n} className="stat-shimmer flex flex-1 flex-col gap-2 rounded-(--r) bg-(--card) px-5 py-4">
               <span className="block text-[clamp(32px,3.5vw,100px)] font-black leading-none tracking-[-0.04em] tabular-nums text-(--text)">
                 {n}
               </span>

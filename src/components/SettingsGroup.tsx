@@ -15,7 +15,7 @@ export default function SettingsGroup() {
 
   return (
     <div className="mt-2.5 flex shrink-0 items-center justify-center gap-2">
-      <button
+<button
         onClick={() => setTheme(theme === "dark" ? "light" : "dark")}
         className="flex cursor-pointer items-center gap-1.5 rounded-full bg-(--card) p-2 text-[10px] font-semibold uppercase tracking-[0.08em] text-(--muted) transition-colors duration-200 hover:text-(--text)"
         title={theme === "dark" ? "Switch to Light" : "Switch to Dark"}

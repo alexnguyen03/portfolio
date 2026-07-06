@@ -17,7 +17,8 @@ export default function SectionContact() {
             Send an Email
           </a>
           <a
-            href="#"
+            href="/CV-NGUYEN_HOAI_NAM.pdf"
+            download
             className="inline-flex items-center rounded-(--r) bg-(--card) px-5.5 py-3 text-[12px] font-bold uppercase tracking-[0.09em] text-(--muted) no-underline shadow-[0_0_0_1px_rgba(255,255,255,0.06)] transition-colors duration-200 hover:bg-(--raised) hover:text-(--text)"
           >
             Download CV

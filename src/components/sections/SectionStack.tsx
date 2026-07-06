@@ -33,7 +33,7 @@ export default function SectionStack() {
                 {tags.map((tag) => (
                   <span
                     key={tag}
-                    className="font-mono-code rounded-(--r) bg-(--card) px-3.25 py-1.5 text-[11.5px] font-medium text-(--muted) transition-colors duration-200 hover:border-(--primary)/30 hover:bg-(--raised) hover:text-(--text)"
+                    className="font-mono-code rounded-(--r) bg-(--card) px-3.25 py-1.5 text-[11.5px] font-bold text-(--muted) transition-colors duration-200 hover:border-(--primary)/30 hover:bg-(--raised) hover:text-(--text)"
                   >
                     {tag}
                   </span>
