@@ -4,23 +4,29 @@ import Image from "next/image";
 
 export default function ProfileCard() {
   return (
-    <div className="relative w-full overflow-hidden rounded-(--r) shadow-sm">
+    <div className="relative w-full overflow-hidden rounded-(--r) shadow-lg">
       {/* Avatar */}
       <div className="relative aspect-3/4 w-full overflow-hidden">
         <Image
           src="/avt.jpg"
-          alt="Nguyễn Hoài Nam"
+          alt="Hoai Nam"
           fill
           className="object-cover object-top"
           priority
         />
         {/* Name overlay — bottom of avatar, overlaps upward */}
-        <div className="absolute bottom-5 left-1/2 -translate-x-1/2 w-11/12 rounded-lg bg-(--card)/60 px-4.5 pt-3.5 pb-4 backdrop-blur-sm">
+        <div className="absolute -top-5 left-1/2 -translate-x-1/2 w-6/12 text-center rounded-lg bg-(--card)/60 px-2 pt-5 backdrop-blur-sm">
+          {/* Row 1: name left, socials right */}
+          <p className="text-[18px] font-extrabold text-(--text)">
+            Software Engineer
+          </p>
+        </div>
+        <div className="absolute -bottom-5 left-1/2 -translate-x-1/2 w-11/12 rounded-lg bg-(--card)/60 px-4.5 pt-3.5 pb-8 backdrop-blur-sm shadow-2xl">
           {/* Row 1: name left, socials right */}
           <div className="flex items-center justify-between gap-2">
             <div>
               <h2 className="text-[18px] font-extrabold leading-none tracking-[-0.02em] text-(--text)">
-                Nguyễn Hoài Nam
+                Hoai Nam
               </h2>
               <p className="mt-1 text-[10px] font-medium uppercase tracking-[0.08em] text-(--primary)">
                 Alex Nguyen
@@ -53,8 +59,10 @@ export default function ProfileCard() {
 
           {/* Row 2: description */}
           <div className="mt-3 border-t border-white/10 pt-3">
-            <p className="text-[16px] font-medium leading-[1.6] text-(--muted)">
-              Full-stack Software Engineer. Building enterprise systems from backend to polished UIs.
+            <p className="text-[16px] text-center text-shadow-2xs font-medium leading-[1.6] text-(--primary)">
+              Full-stack Software Engineer.
+              <br />
+              Building enterprise systems from backend to polished UIs.
             </p>
           </div>
         </div>
