@@ -21,7 +21,7 @@ export default function ProfileCard() {
             Software Engineer
           </p>
         </div>
-        <div className="absolute -bottom-5 left-1/2 -translate-x-1/2 w-11/12 rounded-lg bg-(--card)/60 px-4.5 pt-3.5 pb-8 backdrop-blur-sm shadow-2xl">
+        <div className="absolute -bottom-5 left-1/2 -translate-x-1/2 w-11/12 rounded-lg bg-(--card)/60 px-4.5 pt-3.5 pb-10 backdrop-blur-sm shadow-2xl">
           {/* Row 1: name left, socials right */}
           <div className="flex items-center justify-between gap-2">
             <div>
